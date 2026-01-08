@@ -1,10 +1,14 @@
 import { Image, StyleSheet, Text } from "react-native";
 import { useRouter } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import ThemedView from "../component/ThemedView";
+
+// Importing background image
 import bg from "../assets/bg.png";
+
+// Importing ThemedComponent for Light and Dark mode support
 import ThemedText from "../component/ThemedText";
 import ThemedBtn from "../component/ThemedBtn";
+import ThemedView from "../component/ThemedView";
 
 const Home = () => {
   const router = useRouter();
